@@ -1,5 +1,34 @@
 [
   {
+    "startedAt": "2026-12-03T00:48:12.821Z",
+    "finishedAt": "2026-12-03T00:48:13.616Z",
+    "trigger": "github:schedule",
+    "status": "success",
+    "summary": "518 observations · 43 conflicts · 0 revisions · Ramayana Day 12 · FX ok",
+    "steps": [
+      {
+        "name": "validate",
+        "ok": true,
+        "detail": "518 observations valid (1 inbox file(s))"
+      },
+      {
+        "name": "cross-check",
+        "ok": true,
+        "detail": "Dates, sources and cumulative series consistent"
+      },
+      {
+        "name": "fx",
+        "ok": true,
+        "detail": "USD→INR 92.99, USD→JPY 161.36 (ECB 2026-12-02)"
+      },
+      {
+        "name": "reconcile",
+        "ok": true,
+        "detail": "43 source conflict(s), 0 new revision(s)"
+      }
+    ]
+  },
+  {
     "startedAt": "2026-12-02T13:59:21.744Z",
     "finishedAt": "2026-12-02T13:59:22.524Z",
     "trigger": "github:schedule",
