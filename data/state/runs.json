@@ -1,5 +1,34 @@
 [
   {
+    "startedAt": "2026-12-24T10:40:09.633Z",
+    "finishedAt": "2026-12-24T10:40:10.248Z",
+    "trigger": "github:schedule",
+    "status": "success",
+    "summary": "518 observations · 43 conflicts · 0 revisions · Ramayana Day 12 · FX ok",
+    "steps": [
+      {
+        "name": "validate",
+        "ok": true,
+        "detail": "518 observations valid (1 inbox file(s))"
+      },
+      {
+        "name": "cross-check",
+        "ok": true,
+        "detail": "Dates, sources and cumulative series consistent"
+      },
+      {
+        "name": "fx",
+        "ok": true,
+        "detail": "USD→INR 92.85, USD→JPY 161.76 (ECB 2026-12-23)"
+      },
+      {
+        "name": "reconcile",
+        "ok": true,
+        "detail": "43 source conflict(s), 0 new revision(s)"
+      }
+    ]
+  },
+  {
     "startedAt": "2026-12-24T09:05:00.241Z",
     "finishedAt": "2026-12-24T09:05:00.904Z",
     "trigger": "github:schedule",
@@ -2572,35 +2601,6 @@
         "name": "fx",
         "ok": true,
         "detail": "USD→INR 93.48, USD→JPY 159.3 (ECB 2026-11-17)"
-      },
-      {
-        "name": "reconcile",
-        "ok": true,
-        "detail": "43 source conflict(s), 0 new revision(s)"
-      }
-    ]
-  },
-  {
-    "startedAt": "2026-11-17T10:55:20.657Z",
-    "finishedAt": "2026-11-17T10:55:21.455Z",
-    "trigger": "github:schedule",
-    "status": "success",
-    "summary": "518 observations · 43 conflicts · 0 revisions · Ramayana Day 12 · FX ok",
-    "steps": [
-      {
-        "name": "validate",
-        "ok": true,
-        "detail": "518 observations valid (1 inbox file(s))"
-      },
-      {
-        "name": "cross-check",
-        "ok": true,
-        "detail": "Dates, sources and cumulative series consistent"
-      },
-      {
-        "name": "fx",
-        "ok": true,
-        "detail": "USD→INR 93.93, USD→JPY 159.6 (ECB 2026-11-16)"
       },
       {
         "name": "reconcile",
